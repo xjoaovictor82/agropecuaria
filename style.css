@@ -1,0 +1,89 @@
+/* ==========================================================================
+   CSS CUSTOMIZADO - AGROPECUÁRIA CENTRAL
+   ========================================================================== */
+
+/* 1. Ajuste do Layout Geral e Rodapé Fixo (Sticky Footer) */
+html, body {
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    background-color: #f8f9fa; /* Fundo cinza claro padrão do site */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* O flex-wrapper garante que o conteúdo empurre o footer para o final da tela */
+.flex-wrapper {
+    flex: 1 0 auto;
+}
+
+/* 2. Customização de Cores Temáticas da Agropecuária */
+.bg-agro-dark {
+    background-color: #212529 !important;
+}
+
+.border-agro-amarela {
+    border-color: #ffc107 !important;
+}
+
+/* 3. Efeito de Animação Interativa nos Cards de Produtos */
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Quando o usuário passa o mouse por cima do produto, o card sobe suavemente e ganha sombra */
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15) !important;
+}
+
+/* 4. Customização dos Badges de Estoque */
+.badge {
+    padding: 6px 12px;
+    border-radius: 50px; /* Deixa as tags mais arredondadas e modernas */
+    font-weight: 600;
+}
+
+/* 5. Ajustes de Responsividade Geral para Telas Menores */
+@media (max-width: 768px) {
+    .navbar-brand {
+        margin-bottom: 10px;
+    }
+    form.d-flex {
+        margin-bottom: 10px;
+        order: 3;
+    }
+    .display-4 {
+        font-size: 2.5rem !important; /* Diminui o título do banner principal no celular */
+    }
+}
+
+/* ==========================================================================
+   6. CORES E REGRAS DO RODAPÉ PROFISSIONAL (TRÊS COLUNAS)
+   ========================================================================== */
+footer {
+    background-color: #1a1d20 !important; /* Cor grafite escura elegante para combinar com o topo */
+}
+
+/* RESOLVE O TEXTO INVISÍVEL: Força os textos secundários e parágrafos a ficarem claros */
+footer .text-light-agro, footer p, footer ul li a {
+    color: #dbdbdb !important;
+}
+
+/* Efeito Hover: Faz os Links Rápidos acenderem em amarelo ao posicionar o mouse */
+footer ul li a:hover {
+    color: #ffc107 !important;
+    text-decoration: underline !important;
+}
+
+/* Ajuste de Alinhamento e Espaçamento das Colunas quando aberto no Celular */
+@media (max-width: 768px) {
+    footer .row.response-grid {
+        text-align: center !important; /* Centraliza todos os textos no mobile */
+    }
+    footer .col-md-4 {
+        margin-bottom: 20px; /* Dá um espaço saudável para as colunas não grudarem em pé */
+    }
+}
